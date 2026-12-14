@@ -1,0 +1,12 @@
+{
+  "name": "the-blueprint-profile",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test scripts/github.test.mjs"
+  }
+}
+
